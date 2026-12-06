@@ -1,0 +1,22 @@
+{
+  "name": "manufactura",
+  "displayName": "Manufactura",
+  "description": "Marketing work of every kind for your AI app: research, plans, content, ads, SEO, social media, email, outreach, websites and reports.",
+  "author": {
+    "name": "Marbis d.o.o."
+  },
+  "homepage": "https://manufactura.ai",
+  "license": "LicenseRef-Marbis-Proprietary",
+  "keywords": [
+    "marketing",
+    "seo",
+    "ads",
+    "social media",
+    "content"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://manufactura.ai/support/",
+  "supportUrl": "https://manufactura.ai/support/",
+  "privacyPolicyUrl": "https://manufactura.ai/privacy/",
+  "termsOfServiceUrl": "https://manufactura.ai/terms/"
+}

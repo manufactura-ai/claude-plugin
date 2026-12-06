@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "manufactura": {
+      "type": "http",
+      "url": "https://manufactura.ai/mcp"
+    }
+  }
+}

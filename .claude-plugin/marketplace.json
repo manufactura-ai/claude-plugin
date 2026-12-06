@@ -1,0 +1,14 @@
+{
+  "name": "manufactura",
+  "description": "The Manufactura plugin for Claude: marketing work of every kind for your AI app.",
+  "owner": {
+    "name": "Marbis d.o.o."
+  },
+  "plugins": [
+    {
+      "name": "manufactura",
+      "source": "./plugins/manufactura",
+      "description": "Marketing work of every kind for your AI app: research, plans, content, ads, SEO, social media, email, outreach, websites and reports."
+    }
+  ]
+}
