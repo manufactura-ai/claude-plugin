@@ -6,11 +6,11 @@ This repository holds the Manufactura plugin for Claude. You add it once. New ag
 
 1. Open Claude and go to Customize, then Plugins.
 2. Click Add, then Add marketplace.
-3. Paste https://github.com/manufactura-ai/claude-plugin into the field and click Sync. Claude reminds you to add only marketplaces you trust.
-4. Open the Manufactura plugin from the marketplace and add it.
+3. Paste https://github.com/manufactura-ai/claude-plugin into the field and add it. Add a marketplace only from a source you trust.
+4. Select the Manufactura plugin to read what it holds, then select Add.
 5. Sign in to your Manufactura account when Claude asks. Open the sign-in email in the same browser.
 
-On a Team or Enterprise plan, an owner of your organization may need to allow added marketplaces first.
+On a Team or Enterprise plan, an Owner must first turn on User-created skills in Organization settings, Plugins & skills, Policy.
 
 ## Add it in Claude Code
 
