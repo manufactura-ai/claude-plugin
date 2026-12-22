@@ -24,6 +24,8 @@ On an older Claude Code, type `/plugin marketplace add manufactura-ai/claude-plu
 
 Then turn on auto-update, so each new version of the plugin reaches you by itself. Claude Code leaves auto-update off for a marketplace you add yourself. Type `/plugin`, open the Marketplaces tab, select manufactura and turn on auto-update.
 
+Then sign in to your Manufactura account. Type `/mcp`, select manufactura and select Authenticate, then sign in in the browser that opens. If Claude Code gives you a sign-in link in the chat instead, open it and sign in.
+
 ## What is inside
 
 The plugin is in `plugins/manufactura`. Its own README says what it sends and where. Read the [support page](https://manufactura.ai/support/) for help, the [privacy policy](https://manufactura.ai/privacy/) for how your data is used, and the [terms](https://manufactura.ai/terms/) for the rules of use.
